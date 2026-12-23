@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="330" viewBox="0 0 840 330" role="img" aria-label="swayinx profile terminal card">
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    .dim { fill: #64748b; font-size: 13px; }
+    .prompt-user { fill: #059669; font-size: 13.5px; font-weight: 600; }
+    .prompt-sep { fill: #64748b; font-size: 13.5px; }
+    .prompt-path { fill: #2563eb; font-size: 13.5px; font-weight: 600; }
+    .cmd { fill: #0f172a; font-size: 13.5px; }
+    .art { fill: #2563eb; font-size: 13px; font-weight: 600; }
+    .art2 { fill: #7c3aed; font-size: 13px; font-weight: 600; }
+    .hdr { fill: #0284c7; font-size: 14px; font-weight: 700; }
+    .rule { fill: #cbd5e1; font-size: 13px; }
+    .key { fill: #2563eb; font-size: 13px; font-weight: 600; }
+    .val { fill: #0f172a; font-size: 13px; }
+    .accent { fill: #7c3aed; font-size: 13px; }
+  </style>
+
+  <!-- Outer frame -->
+  <rect x="0.5" y="0.5" width="839" height="329" rx="12" ry="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <!-- Titlebar -->
+  <path d="M 0.5 12.5 Q 0.5 0.5 12.5 0.5 L 827.5 0.5 Q 839.5 0.5 839.5 12.5 L 839.5 38 L 0.5 38 Z" fill="#f1f5f9"/>
+  <line x1="0.5" y1="38" x2="839.5" y2="38" stroke="#cbd5e1" stroke-width="1"/>
+
+  <!-- Window controls -->
+  <circle cx="22" cy="19.5" r="5.5" fill="#ef4444"/>
+  <circle cx="40" cy="19.5" r="5.5" fill="#f59e0b"/>
+  <circle cx="58" cy="19.5" r="5.5" fill="#10b981"/>
+  <text x="420" y="24" text-anchor="middle" class="mono dim">swayinx@omarchy: ~</text>
+
+  <!-- Prompt line -->
+  <text x="26" y="68" class="mono">
+    <tspan class="prompt-user">swayinx@omarchy</tspan>
+    <tspan class="prompt-sep"> </tspan>
+    <tspan class="prompt-path">~</tspan>
+    <tspan class="prompt-sep"> $ </tspan>
+    <tspan class="cmd">fastfetch --profile</tspan>
+  </text>
+
+  <!-- Left column: minimalist geometric ASCII emblem -->
+  <text x="34" y="108" class="mono art" xml:space="preserve">    ┌─────────┐    </text>
+  <text x="34" y="128" class="mono art" xml:space="preserve">   ╱  ┌─────┐  ╲   </text>
+  <text x="34" y="148" class="mono art" xml:space="preserve">  │   │  &gt;_ │   │  </text>
+  <text x="34" y="168" class="mono art2" xml:space="preserve">  │   └─────┘   │  </text>
+  <text x="34" y="188" class="mono art2" xml:space="preserve">   ╲  ┌─┴─┴─┐  ╱   </text>
+  <text x="34" y="208" class="mono art2" xml:space="preserve">    └─────────┘    </text>
+  <text x="34" y="236" class="mono dim" xml:space="preserve">    [ swayinx ]    </text>
+
+  <!-- Right column: profile key-values -->
+  <text x="228" y="106" class="mono hdr">swayinx@github</text>
+  <text x="228" y="124" class="mono rule">────────────────────────────────────────────────────────────────</text>
+
+  <text x="228" y="148" class="mono"><tspan class="key">Focus</tspan><tspan class="val">     Systems Programming, Network Security &amp; Full-Stack TS</tspan></text>
+  <text x="228" y="172" class="mono"><tspan class="key">Langs</tspan><tspan class="val">     C11 / C++17 · Python · TypeScript · SQL · Bash</tspan></text>
+  <text x="228" y="196" class="mono"><tspan class="key">Core</tspan><tspan class="val">      GDB · Raw Sockets · AEAD · React 19 · IndexedDB</tspan></text>
+  <text x="228" y="220" class="mono"><tspan class="key">Tools</tspan><tspan class="val">     Linux (Arch) · Neovim · Docker · Cloudflare Workers</tspan></text>
+  <text x="228" y="244" class="mono"><tspan class="key">Projects</tspan><tspan class="accent">  PtrScope · Chameleon-Ping · Shirube</tspan></text>
+
+  <!-- Palette swatches -->
+  <rect x="228" y="268" width="24" height="12" rx="2" fill="#ef4444"/>
+  <rect x="258" y="268" width="24" height="12" rx="2" fill="#f59e0b"/>
+  <rect x="288" y="268" width="24" height="12" rx="2" fill="#059669"/>
+  <rect x="318" y="268" width="24" height="12" rx="2" fill="#0284c7"/>
+  <rect x="348" y="268" width="24" height="12" rx="2" fill="#2563eb"/>
+  <rect x="378" y="268" width="24" height="12" rx="2" fill="#7c3aed"/>
+  <rect x="408" y="268" width="24" height="12" rx="2" fill="#0f172a"/>
+
+  <!-- Bottom cursor prompt -->
+  <text x="26" y="308" class="mono">
+    <tspan class="prompt-user">swayinx@omarchy</tspan>
+    <tspan class="prompt-sep"> </tspan>
+    <tspan class="prompt-path">~</tspan>
+    <tspan class="prompt-sep"> $ </tspan>
+    <tspan class="cmd">█</tspan>
+  </text>
+</svg>
