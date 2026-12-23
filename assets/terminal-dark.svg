@@ -1,75 +1,147 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="330" viewBox="0 0 840 330" role="img" aria-label="swayinx profile terminal card">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="350" viewBox="0 0 900 350" role="img" aria-label="swayinx GitHub profile terminal card">
+  <defs>
+    <linearGradient id="bg-dark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a1b26"/>
+      <stop offset="100%" stop-color="#14151f"/>
+    </linearGradient>
+    <linearGradient id="accent-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7aa2f7"/>
+      <stop offset="50%" stop-color="#bb9af7"/>
+      <stop offset="100%" stop-color="#7dcfff"/>
+    </linearGradient>
+    <linearGradient id="divider-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7aa2f7" stop-opacity="0.9"/>
+      <stop offset="55%" stop-color="#bb9af7" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#292e42" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="emblem-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7aa2f7" stop-opacity="0.16"/>
+      <stop offset="60%" stop-color="#bb9af7" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#1a1b26" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dot-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="0.9" fill="#565f89" fill-opacity="0.18"/>
+    </pattern>
+    <clipPath id="frame-clip">
+      <rect x="1" y="1" width="898" height="348" rx="14" ry="14"/>
+    </clipPath>
+  </defs>
+
   <style>
     .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
-    .dim { fill: #565f89; font-size: 13px; }
-    .prompt-user { fill: #9ece6a; font-size: 13.5px; font-weight: 600; }
-    .prompt-sep { fill: #565f89; font-size: 13.5px; }
-    .prompt-path { fill: #7aa2f7; font-size: 13.5px; font-weight: 600; }
-    .cmd { fill: #c0caf5; font-size: 13.5px; }
-    .art { fill: #7aa2f7; font-size: 13px; font-weight: 600; }
-    .art2 { fill: #bb9af7; font-size: 13px; font-weight: 600; }
-    .hdr { fill: #7dcfff; font-size: 14px; font-weight: 700; }
-    .rule { fill: #3b4261; font-size: 13px; }
-    .key { fill: #7aa2f7; font-size: 13px; font-weight: 600; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+    .title { fill: #787c99; font-size: 12.5px; font-weight: 500; }
+    .pill-text { fill: #9aa5ce; font-size: 11px; font-weight: 600; letter-spacing: 0.4px; }
+    .handle { fill: #c0caf5; font-size: 16px; font-weight: 700; letter-spacing: 0.2px; }
+    .subtitle { fill: #787c99; font-size: 12px; font-weight: 500; }
+    .prompt-sym { fill: #9ece6a; font-size: 13.5px; font-weight: 700; }
+    .prompt-cmd { fill: #c0caf5; font-size: 13.5px; font-weight: 500; }
+    .hdr { fill: #7dcfff; font-size: 14.5px; font-weight: 700; letter-spacing: 0.3px; }
+    .hdr-dim { fill: #565f89; font-size: 13px; font-weight: 500; }
+    .key { fill: #7aa2f7; font-size: 12.5px; font-weight: 600; }
     .val { fill: #c0caf5; font-size: 13px; }
-    .accent { fill: #bb9af7; font-size: 13px; }
+    .val-accent { fill: #bb9af7; font-size: 13px; font-weight: 500; }
+    .mode-text { fill: #15161e; font-size: 11px; font-weight: 800; letter-spacing: 0.8px; }
+    .status-text { fill: #787c99; font-size: 11.5px; font-weight: 500; }
+    .status-branch { fill: #bb9af7; font-size: 11.5px; font-weight: 600; }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    .cursor { animation: blink 1.1s step-end infinite; }
   </style>
 
-  <!-- Outer frame -->
-  <rect x="0.5" y="0.5" width="839" height="329" rx="12" ry="12" fill="#1a1b26" stroke="#292e42" stroke-width="1"/>
-  <!-- Titlebar -->
-  <path d="M 0.5 12.5 Q 0.5 0.5 12.5 0.5 L 827.5 0.5 Q 839.5 0.5 839.5 12.5 L 839.5 38 L 0.5 38 Z" fill="#16161e"/>
-  <line x1="0.5" y1="38" x2="839.5" y2="38" stroke="#292e42" stroke-width="1"/>
+  <!-- Clipped window interior -->
+  <g clip-path="url(#frame-clip)">
+    <!-- Base gradient + subtle dot grid -->
+    <rect x="0" y="0" width="900" height="350" fill="url(#bg-dark)"/>
+    <rect x="0" y="38" width="900" height="284" fill="url(#dot-grid)"/>
 
-  <!-- Window controls -->
-  <circle cx="22" cy="19.5" r="5.5" fill="#f7768e"/>
-  <circle cx="40" cy="19.5" r="5.5" fill="#e0af68"/>
-  <circle cx="58" cy="19.5" r="5.5" fill="#9ece6a"/>
-  <text x="420" y="24" text-anchor="middle" class="mono dim">swayinx@omarchy: ~</text>
+    <!-- Ambient glow behind emblem -->
+    <circle cx="141" cy="170" r="115" fill="url(#emblem-glow)"/>
 
-  <!-- Prompt line -->
-  <text x="26" y="68" class="mono">
-    <tspan class="prompt-user">swayinx@omarchy</tspan>
-    <tspan class="prompt-sep"> </tspan>
-    <tspan class="prompt-path">~</tspan>
-    <tspan class="prompt-sep"> $ </tspan>
-    <tspan class="cmd">fastfetch --profile</tspan>
-  </text>
+    <!-- Window chrome top bar -->
+    <rect x="0" y="0" width="900" height="38" fill="#16161e"/>
+    <line x1="0" y1="38" x2="900" y2="38" stroke="#292e42" stroke-width="1"/>
+    <circle cx="24" cy="19" r="5.5" fill="#f7768e"/>
+    <circle cx="42" cy="19" r="5.5" fill="#e0af68"/>
+    <circle cx="60" cy="19" r="5.5" fill="#9ece6a"/>
+    <text x="450" y="23.5" text-anchor="middle" class="mono title">swayinx@omarchy — ~/profile</text>
+    <rect x="826" y="10" width="52" height="18" rx="9" fill="#24283b" stroke="#2f3549" stroke-width="1"/>
+    <text x="852" y="23" text-anchor="middle" class="mono pill-text">zsh</text>
 
-  <!-- Left column: minimalist geometric ASCII emblem -->
-  <text x="34" y="108" class="mono art" xml:space="preserve">    ┌─────────┐    </text>
-  <text x="34" y="128" class="mono art" xml:space="preserve">   ╱  ┌─────┐  ╲   </text>
-  <text x="34" y="148" class="mono art" xml:space="preserve">  │   │  &gt;_ │   │  </text>
-  <text x="34" y="168" class="mono art2" xml:space="preserve">  │   └─────┘   │  </text>
-  <text x="34" y="188" class="mono art2" xml:space="preserve">   ╲  ┌─┴─┴─┐  ╱   </text>
-  <text x="34" y="208" class="mono art2" xml:space="preserve">    └─────────┘    </text>
-  <text x="34" y="236" class="mono dim" xml:space="preserve">    [ swayinx ]    </text>
+    <!-- Left pane: vector hexagon emblem -->
+    <g transform="translate(141, 152)">
+      <!-- Outer soft hexagon -->
+      <path d="M 0 -58 L 50 -29 L 50 29 L 0 58 L -50 29 L -50 -29 Z" fill="#1f2335" fill-opacity="0.7" stroke="url(#accent-grad)" stroke-width="2"/>
+      <!-- Inner technical hexagon -->
+      <path d="M 0 -46 L 40 -23 L 40 23 L 0 46 L -40 23 L -40 -23 Z" fill="none" stroke="#3b4261" stroke-width="1" stroke-dasharray="4 4"/>
+      <!-- Terminal chevron + underscore mark -->
+      <path d="M -17 -11 L -2 0 L -17 11" fill="none" stroke="#7dcfff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <line x1="4" y1="11" x2="20" y2="11" stroke="#bb9af7" stroke-width="3.2" stroke-linecap="round"/>
+      <!-- Accent corner nodes -->
+      <circle cx="0" cy="-58" r="2.6" fill="#7aa2f7"/>
+      <circle cx="50" cy="29" r="2.6" fill="#7dcfff"/>
+      <circle cx="-50" cy="29" r="2.6" fill="#bb9af7"/>
+    </g>
 
-  <!-- Right column: profile key-values -->
-  <text x="228" y="106" class="mono hdr">swayinx@github</text>
-  <text x="228" y="124" class="mono rule">────────────────────────────────────────────────────────────────</text>
+    <text x="141" y="242" text-anchor="middle" class="mono handle">@swayinx</text>
+    <text x="141" y="262" text-anchor="middle" class="sans subtitle">CS Student</text>
 
-  <text x="228" y="148" class="mono"><tspan class="key">Focus</tspan><tspan class="val">     Systems Programming, Network Security &amp; Full-Stack TS</tspan></text>
-  <text x="228" y="172" class="mono"><tspan class="key">Langs</tspan><tspan class="val">     C11 / C++17 · Python · TypeScript · SQL · Bash</tspan></text>
-  <text x="228" y="196" class="mono"><tspan class="key">Core</tspan><tspan class="val">      GDB · Raw Sockets · AEAD · React 19 · IndexedDB</tspan></text>
-  <text x="228" y="220" class="mono"><tspan class="key">Tools</tspan><tspan class="val">     Linux (Arch) · Neovim · Docker · Cloudflare Workers</tspan></text>
-  <text x="228" y="244" class="mono"><tspan class="key">Projects</tspan><tspan class="accent">  PtrScope · Chameleon-Ping · Shirube</tspan></text>
+    <!-- Subtle vertical pane separator -->
+    <line x1="254" y1="68" x2="254" y2="292" stroke="#292e42" stroke-width="1"/>
 
-  <!-- Palette swatches -->
-  <rect x="228" y="268" width="24" height="12" rx="2" fill="#f7768e"/>
-  <rect x="258" y="268" width="24" height="12" rx="2" fill="#e0af68"/>
-  <rect x="288" y="268" width="24" height="12" rx="2" fill="#9ece6a"/>
-  <rect x="318" y="268" width="24" height="12" rx="2" fill="#7dcfff"/>
-  <rect x="348" y="268" width="24" height="12" rx="2" fill="#7aa2f7"/>
-  <rect x="378" y="268" width="24" height="12" rx="2" fill="#bb9af7"/>
-  <rect x="408" y="268" width="24" height="12" rx="2" fill="#c0caf5"/>
+    <!-- Right pane: fastfetch info -->
+    <text x="286" y="79" class="mono">
+      <tspan class="prompt-sym">❯</tspan>
+      <tspan class="prompt-cmd">  fastfetch --short</tspan>
+    </text>
 
-  <!-- Bottom cursor prompt -->
-  <text x="26" y="308" class="mono">
-    <tspan class="prompt-user">swayinx@omarchy</tspan>
-    <tspan class="prompt-sep"> </tspan>
-    <tspan class="prompt-path">~</tspan>
-    <tspan class="prompt-sep"> $ </tspan>
-    <tspan class="cmd">█</tspan>
-  </text>
+    <text x="286" y="114" class="mono">
+      <tspan class="hdr">swayinx</tspan><tspan class="hdr-dim">@github</tspan>
+    </text>
+    <line x1="286" y1="126" x2="862" y2="126" stroke="url(#divider-grad)" stroke-width="1.5"/>
+
+    <!-- Key-value rows -->
+    <text x="286" y="156" class="mono key">Role</text>
+    <text x="394" y="156" class="sans val">Computer Science Student</text>
+
+    <text x="286" y="184" class="mono key">Focus</text>
+    <text x="394" y="184" class="sans val">Learning by building interactive tools &amp; web apps</text>
+
+    <text x="286" y="212" class="mono key">Languages</text>
+    <text x="394" y="212" class="mono val">C / C++  ·  Python  ·  TypeScript</text>
+
+    <text x="286" y="240" class="mono key">Setup</text>
+    <text x="394" y="240" class="sans val">Arch Linux (Omarchy)  ·  Neovim  ·  Git</text>
+
+    <text x="286" y="268" class="mono key">Pinned</text>
+    <text x="394" y="268" class="mono val-accent">PtrScope  ·  Chameleon-Ping  ·  Shirube</text>
+
+    <!-- Tokyo Night palette strip -->
+    <g transform="translate(286, 288)">
+      <rect x="0" y="0" width="26" height="8" rx="4" fill="#f7768e"/>
+      <rect x="34" y="0" width="26" height="8" rx="4" fill="#e0af68"/>
+      <rect x="68" y="0" width="26" height="8" rx="4" fill="#9ece6a"/>
+      <rect x="102" y="0" width="26" height="8" rx="4" fill="#7dcfff"/>
+      <rect x="136" y="0" width="26" height="8" rx="4" fill="#7aa2f7"/>
+      <rect x="170" y="0" width="26" height="8" rx="4" fill="#bb9af7"/>
+      <rect x="204" y="0" width="26" height="8" rx="4" fill="#c0caf5"/>
+    </g>
+
+    <!-- Bottom Neovim-style statusline -->
+    <rect x="0" y="322" width="900" height="28" fill="#16161e"/>
+    <line x1="0" y1="322" x2="900" y2="322" stroke="#292e42" stroke-width="1"/>
+    <rect x="0" y="322" width="76" height="28" fill="#7aa2f7"/>
+    <text x="38" y="340" text-anchor="middle" class="mono mode-text">NORMAL</text>
+    <rect x="76" y="322" width="66" height="28" fill="#24283b"/>
+    <text x="109" y="340" text-anchor="middle" class="mono status-branch">⎇ main</text>
+    <text x="158" y="340" class="mono status-text">README.md</text>
+
+    <text x="854" y="340" text-anchor="end" class="mono status-text">utf-8 · unix</text>
+    <rect x="866" y="329" width="7" height="14" rx="1" fill="#7aa2f7" class="cursor"/>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="0.5" y="0.5" width="899" height="349" rx="14" ry="14" fill="none" stroke="#292e42" stroke-width="1"/>
 </svg>
